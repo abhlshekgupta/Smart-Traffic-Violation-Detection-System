@@ -1,25 +1,17 @@
 # Smart Traffic Violation Detection System
 
 
-<img width="1914" height="701" alt="Screenshot 2025-10-29 135817" src="https://github.com/user-attachments/assets/aff8ded2-392f-4011-9e25-a3303ff4211f" />
-
-<img width="1917" height="830" alt="Screenshot 2025-10-29 135828" src="https://github.com/user-attachments/assets/d5e910cf-1b92-42c8-9ed1-f45688f7ebe9" />
-
-<img width="1900" height="869" alt="Screenshot 2025-10-29 135840" src="https://github.com/user-attachments/assets/b0f5a7d0-746c-49c8-9a52-a6ec2cbbe886" />
-
-<img width="1911" height="651" alt="Screenshot 2025-10-29 140021" src="https://github.com/user-attachments/assets/f5b480a2-11a7-4f8d-ae05-9abc809c461c" />
-
-<img width="1912" height="681" alt="Screenshot 2025-10-29 140032" src="https://github.com/user-attachments/assets/2a554e42-402d-4296-99b1-5eb2d8d72109" />
-
-<img width="1911" height="897" alt="Screenshot 2025-10-29 140349" src="https://github.com/user-attachments/assets/674d7844-a5fe-453f-859b-e85a8d0d1f5e" />
-
-<img width="1913" height="779" alt="Screenshot 2025-10-29 140406" src="https://github.com/user-attachments/assets/95535199-c46e-4429-b441-81f641978a91" />
-
----
-
 ## 🚦 Overview
 
 The **Smart Traffic Violation Detection System** is a comprehensive, production-ready web application designed for automated detection, management, and enforcement of traffic violations leveraging AI-powered computer vision. Tailored specifically for Indian government transport authorities, it features a modern light/dark theme, advanced analytics, real-time monitoring, citizen portal simulation, and more.
+
+---
+
+<img width="1912" height="840" alt="Screenshot 2026-07-16 213820" src="https://github.com/user-attachments/assets/80e5c54c-6f5d-4ffa-89be-008d3f6f0486" />
+<img width="1916" height="759" alt="Screenshot 2026-07-16 213904" src="https://github.com/user-attachments/assets/e699a8a8-c8a5-4d32-a54e-3e3ea2b15844" />
+<img width="1908" height="799" alt="Screenshot 2026-07-16 213855" src="https://github.com/user-attachments/assets/b5737af1-820e-4dfb-88e3-088ab82c8b12" />
+<img width="1911" height="811" alt="Screenshot 2026-07-16 213846" src="https://github.com/user-attachments/assets/4e24ec48-869a-497f-8d8a-ca2a61e1008a" />
+<img width="1894" height="847" alt="Screenshot 2026-07-16 213833" src="https://github.com/user-attachments/assets/60da2588-deb5-4934-9f25-6bc8988a8467" />
 
 ---
 
